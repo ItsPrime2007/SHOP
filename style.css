@@ -1,0 +1,93 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapper {
+    flex: 1;
+}
+
+.hero {
+    background: lightblue;
+    border-radius: 15px;
+
+    animation: fadeIn 2s;
+}
+
+.card {
+    transition: 0.5s;
+    animation: slideUp 1s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.logo {
+    animation: pulse 2s infinite;
+}
+
+.cart {
+    position: sticky;
+    top: 20px;
+
+    border: 1px solid gray;
+    padding: 15px;
+    border-radius: 10px;
+    background: white;
+}
+
+.product-img {
+    height: 200px;
+    object-fit: contain;
+}
+
+footer {
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes slideUp {
+
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
